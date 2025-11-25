@@ -1,0 +1,17 @@
+.fee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.student-info {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 5px;
+  border-left: 4px solid #667eea;
+}
+
+.student-info p {
+  margin: 0.5rem 0;
+  color: #333;
+}

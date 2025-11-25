@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "1764066947296",
+    "name": "Ahmed Ashger",
+    "rollNumber": "0018",
+    "class": "playgroup",
+    "totalFees": 1000,
+    "paidFees": 1000,
+    "feeHistory": [
+      {
+        "amount": 1000,
+        "date": "2025-11-25"
+      }
+    ],
+    "createdAt": "2025-11-25T10:35:47.296Z"
+  }
+]

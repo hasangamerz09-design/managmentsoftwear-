@@ -1,0 +1,160 @@
+.list-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.search-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.search-section h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.search-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.button-group {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 1rem;
+}
+
+.clear-btn, .print-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.clear-btn {
+  background: #f44336;
+  color: white;
+}
+
+.clear-btn:hover {
+  background: #d32f2f;
+}
+
+.print-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.print-btn:hover {
+  background: #388e3c;
+}
+
+.results-section h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.count {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: normal;
+}
+
+.no-results {
+  text-align: center;
+  padding: 2rem;
+  color: #999;
+  font-size: 1.1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.student-table th,
+.student-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.student-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #555;
+}
+
+.student-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.status {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.status.paid {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status.unpaid {
+  background: #ffebee;
+  color: #c62828;
+}
+
+@media print {
+  .list-container {
+    box-shadow: none;
+    padding: 1rem;
+  }
+
+  .search-section {
+    display: none;
+  }
+
+  .student-table {
+    font-size: 0.9rem;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 0.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .table-container {
+    overflow-x: scroll;
+  }
+
+  .student-table {
+    font-size: 0.9rem;
+  }
+
+  .student-table th,
+  .student-table td {
+    padding: 0.5rem;
+  }
+}
